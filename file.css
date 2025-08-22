@@ -1,0 +1,62 @@
+.button:hover {
+    background-color: aquamarine;
+    color:darkgreen
+
+
+}
+.button:active {
+    background-color: blue;
+    color: white;
+}
+.input:focus {
+    border-color: rgb(255, 238, 0);
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    background-color: lime;
+}
+.conteiner:first-child {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+.text {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #52cdeb;
+    margin-bottom: 16px;
+}
+img :last-child {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+.list {
+    list-style: none;
+    padding: 0;
+}
+.list__item {
+    padding: 10px;
+    border-bottom: 1px solid #ee6a6a;
+}           
+.list__item:hover {
+   background-color: #585ae0;
+   color:#007bff
+}
+.list__item:active {
+   background-color: #08b0de;
+   color: #007bff;
+}
+.list__item:nth-child(even) {
+   background-color: #ca1d1d;
+   color:#007bff
+}
+.list__item:nth-child(3) {
+   background-color: #4c04d2ed;
+   color: #07f15d;
+}
